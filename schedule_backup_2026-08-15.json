@@ -1,0 +1,6826 @@
+{
+  "events": [
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstz7uzpktlr",
+      "date": "2026-08-15",
+      "_reminded": false
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstz7uzpk063",
+      "date": "2026-08-15",
+      "_reminded": false
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstz7uzpbfxy",
+      "date": "2026-08-15",
+      "_reminded": false
+    },
+    {
+      "title": "学习",
+      "start": "08:10:00",
+      "end": "11:30:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstz7uzp0yp2",
+      "date": "2026-08-15",
+      "_reminded": false
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstz7uzp4vkf",
+      "date": "2026-08-15",
+      "_reminded": false
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstz7uzpt7pw",
+      "date": "2026-08-15",
+      "_reminded": false
+    },
+    {
+      "title": "学习",
+      "start": "13:20:00",
+      "end": "16:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstz7uzppk94",
+      "date": "2026-08-15",
+      "_reminded": false
+    },
+    {
+      "title": "复习",
+      "start": "16:10:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstz7uzpn9sw",
+      "date": "2026-08-15"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstz7uzpoe8u",
+      "date": "2026-08-15"
+    },
+    {
+      "title": "学习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstz7uzpxrjy",
+      "date": "2026-08-15"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstz7uzpj8ht",
+      "date": "2026-08-15"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstz7uzprocw",
+      "date": "2026-08-15"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstzw1w5uv56",
+      "date": "2026-08-16"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstzw1w5t7vx",
+      "date": "2026-08-16"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstzw1w5ga99",
+      "date": "2026-08-16"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstzw1w5lecf",
+      "date": "2026-08-16"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstzw1w5f6s1",
+      "date": "2026-08-16"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstzw1w522un",
+      "date": "2026-08-16"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstzw1w5wv9o",
+      "date": "2026-08-16"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstzw1w5inp5",
+      "date": "2026-08-16"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstzw1w5sob3",
+      "date": "2026-08-16"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstzw1w5163c",
+      "date": "2026-08-16"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "mstzw1w5kfzi",
+      "date": "2026-08-16"
+    },
+    {
+      "id": "mstzzp42lk3l",
+      "date": "2026-08-16",
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      }
+    },
+    {
+      "id": "msu00mq2j6hc",
+      "date": "2026-08-16",
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      }
+    },
+    {
+      "id": "msu02ebmdpo7",
+      "date": "2026-08-16",
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      }
+    },
+    {
+      "id": "msu03a1mlbay",
+      "date": "2026-08-16",
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      }
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544ij0be",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544igm1a",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544ivvjw",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544i896k",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544ils2z",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544idp66",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0544iualn",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544iulrp",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544inxpc",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544ij8kf",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "管理学考试",
+      "start": "14:00:00",
+      "end": "16:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544i1qov",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544i4mbs",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544ifv9e",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544ifwur",
+      "date": "2026-08-14"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0544ieelr",
+      "date": "2026-08-14"
+    },
+    {
+      "id": "msu05r9utcyz",
+      "date": "2026-08-14",
+      "title": "复习",
+      "start": "16:10:00",
+      "end": "17:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      }
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wefudp0q",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wefuocv0",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wefu9q3q",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "学习",
+      "start": "08:10:00",
+      "end": "11:30:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wefufmvz",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wefu78m1",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wefuppjz",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "学习",
+      "start": "13:20:00",
+      "end": "16:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wefum2yj",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "复习",
+      "start": "16:10:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wefuh103",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wefuoq5k",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "学习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wefu75m6",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wefu980g",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wefumhl9",
+      "date": "2026-08-18"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvcroqy",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvcgijj",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvc650g",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvcm3gj",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvc9sg6",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvcdq04",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0wxvc4vmh",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvcbsoe",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvcpgpx",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvcvnos",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvcyr34",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvctwh6",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0wxvc499y",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvc6gtz",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0wxvcwuns",
+      "date": "2026-08-19"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d5qyad",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d5nwn8",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d5ikbx",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d55kbi",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d5kx4j",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d55i9q",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0x4d5j26h",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d559hf",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d53051",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d599op",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "管理学",
+      "start": "14:00:00",
+      "end": "16:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d5yv4c",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "复习",
+      "start": "16:10:00",
+      "end": "17:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d5bvlg",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d55ufs",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d5892n",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d5mavl",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0x4d5s4e6",
+      "date": "2026-08-20"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxu8l8",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxkpdq",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxwasc",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxlq28",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxxw27",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxzh30",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0xjmx9ebd",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxjon5",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxkya6",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxgw2z",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxld6m",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxonbo",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0xjmxfxai",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxnv6n",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xjmxbo6o",
+      "date": "2026-08-24"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxs5g6d",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxsufpm",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxs3hnl",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxss46v",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxsy5om",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxsjwup",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0xrxszwz3",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxss4yf",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxsrk2z",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxstgjl",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxscbc8",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxsiui9",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0xrxswp8c",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxs2g9t",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xrxsukip",
+      "date": "2026-08-28"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye0dfmm",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye0n6r8",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye01zql",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye0i1z6",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye0496j",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye0lu6z",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0xye0ymmn",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye0w76o",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye0gsnb",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye0t4i9",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye0p60d",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye0u9zw",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0xye0fgro",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye05vqn",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0xye0ciw8",
+      "date": "2026-09-02"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fcp99u",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fc4m7h",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fcbnse",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fcc6cx",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fcjdhx",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fc1j9k",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0y2fcmn05",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fckps3",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fc6hk0",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fct53z",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fcsts0",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fczl3a",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0y2fc18hz",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fcci5f",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y2fcp0vr",
+      "date": "2026-09-06"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zddium",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zdwucf",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zd66j7",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zdpfnq",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zdeh57",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zdoo8j",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0y6zdd8hu",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zddr4k",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zdfkek",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zdq60x",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zdmakg",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zdtazi",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0y6zdmcys",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zdih1i",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0y6zd37fi",
+      "date": "2026-09-11"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaupl0br",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaup4ekt",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaup4xy7",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaupteqn",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaup9imt",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaup5qeb",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0yaup0f20",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaup770g",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaupfvsu",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaupat02",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaup4skd",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaup6wpe",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0yaup1p9j",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaup61ti",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yaupgdxi",
+      "date": "2026-09-15"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeoa6qi",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeoobln",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeowed7",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeovjzv",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeo913k",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeohssm",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0yeeo6jy4",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeoqnxk",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeo0msn",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeogda8",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeova1c",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeowzq6",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0yeeoouek",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeok0w0",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yeeo8czz",
+      "date": "2026-09-16"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49jgmo",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49bfs6",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49shpc",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49jf3l",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49xlwd",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49i70y",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0yj49q5t3",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49jwjc",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49vkew",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49zral",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49qtqm",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49ojua",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0yj49vyqo",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49ue9e",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yj49zaae",
+      "date": "2026-09-24"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yrop9pr4",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yropr8zl",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yropiv95",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yropluhf",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yropukaz",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yropicuy",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0yrop6tj8",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yropwg0t",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yroplnpo",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yropf814",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yropg9fz",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yrops8hx",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0yropkxha",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yropln1w",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yrop7g4y",
+      "date": "2026-09-25"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk0lgtn",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk0sajz",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk04mgk",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk0fwdd",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk0m8ag",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk0bcsv",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0yvk0p6cp",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk0v65s",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk0fmdn",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk0p912",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk0dkwy",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk0c6k5",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0yvk0v0ae",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk08bt3",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0yvk04yge",
+      "date": "2026-09-29"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m1xhz4",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m1ht9j",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m1m2gb",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m1hl8v",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m179i3",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m1zng8",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0z0m15k8w",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m12vf7",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m15ahx",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m1ztgs",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m16spu",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m1b4df",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0z0m1k90v",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m1nkv7",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z0m1zy0l",
+      "date": "2026-10-03"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47ce9j4",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47c835v",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47cxnvn",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47cmusy",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47cnmrj",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47cdst3",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0z47cghfx",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47cmyhz",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47c7daf",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47cjsrl",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47cvgiz",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47cc0im",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0z47cjhz9",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47cwkum",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z47cu7et",
+      "date": "2026-10-04"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rk50r4",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rk8a4y",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rk4v5h",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rkb0io",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rki2nk",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rkd1he",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0z8rkvem2",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rklfhl",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rkv9dk",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rkoqmc",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rk4y87",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rkjovn",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0z8rks7g6",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rk8xg3",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0z8rkb032",
+      "date": "2026-10-08"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdixbk8v",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdixkq9i",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdix6p4u",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdix32jo",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdixnenf",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdix9vzx",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0zdixspug",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdixxtxl",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdix31zr",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdixy3j6",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdixa89n",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdix2kfd",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0zdix0drg",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdixruzg",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zdixxmzn",
+      "date": "2026-10-13"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie13z9y",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie15d4c",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie18euf",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie1zp9p",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie1e5hp",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie1uf8t",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0zie1hyhr",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie123vv",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie1k9v4",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie10ccw",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie1t90w",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie17zkn",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0zie1qdvc",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie13uky",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zie18c5h",
+      "date": "2026-10-17"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znewtm5v",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znewempg",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znew3jom",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znews2ue",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znew9vsu",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znewgsg2",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0znewn9if",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znewsqym",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znew4gyo",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znewvwjw",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znew2y3e",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znewa5n4",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0znews9uh",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znewhmng",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0znew28js",
+      "date": "2026-10-21"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru0pgnc",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru0rnqp",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru0ms21",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru09m1k",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru0eh9r",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru0zg3k",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0zru0jsc6",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru064rj",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru0e40d",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru0xhs5",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru049fb",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru0qbhv",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0zru0vu8f",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru0cepb",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zru0s2bd",
+      "date": "2026-10-26"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu84rp3",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu8n9rv",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu8lxi7",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu8t648",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu8oihd",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu8x55c",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu0zvu83li7",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu8m6yj",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu838w5",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu8ht5t",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "申论",
+      "start": "14:00:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu8gy0o",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu80dz1",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": false,
+        "method": "both"
+      },
+      "id": "msu0zvu8dri9",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu87rpb",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu0zvu8796z",
+      "date": "2026-10-30"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrcp6wy",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrc3mkr",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrck6sx",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrc8che",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrcedfn",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrcprum",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu10jrc59ul",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrcp69a",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrc2vxb",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrcwvp8",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "管理学",
+      "start": "14:00:00",
+      "end": "16:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrc3hqj",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "复习",
+      "start": "16:10:00",
+      "end": "17:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrcz0og",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrcclsf",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrc8fah",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrcp70i",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10jrc53bu",
+      "date": "2026-08-29"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pughuph",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pugvxu3",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pug81da",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10puggkm8",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pug5l85",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pugruo4",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu10pugvypz",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pugs1tf",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pugktc3",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pugfm2j",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "管理学",
+      "start": "14:00:00",
+      "end": "16:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pug49bu",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "复习",
+      "start": "16:10:00",
+      "end": "17:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pugz4x6",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pug68z8",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pugw5hp",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pugkiza",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10pugi1hm",
+      "date": "2026-09-07"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10uncq86q",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10uncgn18",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10unct4uc",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10uncyv6l",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10uncnxgi",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10uncv53f",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu10unc78d9",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10uncc9p8",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10unci2r6",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10unc558z",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "管理学",
+      "start": "14:00:00",
+      "end": "16:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10uncewg7",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "复习",
+      "start": "16:10:00",
+      "end": "17:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10uncqgim",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10unc03k9",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10unc0vdk",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10unc76ob",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu10unc0fwo",
+      "date": "2026-09-20"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114w1mir",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114ws1hd",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114waymr",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114wj9j7",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114w5b67",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114wvun3",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu1114wfqlp",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114w220p",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114wme70",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114whedf",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "管理学",
+      "start": "14:00:00",
+      "end": "16:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114wf2gz",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "复习",
+      "start": "16:10:00",
+      "end": "17:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114wo9qb",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114wipai",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114wx0fd",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114wffs8",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu1114w3zvt",
+      "date": "2026-10-12"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qw2dpd",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qwf3kv",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qwesw1",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "复习",
+      "start": "08:10:00",
+      "end": "08:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qw5ey9",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "进入考试准备",
+      "start": "08:40:00",
+      "end": "08:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qwd67x",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "公共考试科目",
+      "start": "09:00:00",
+      "end": "11:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qwa1rp",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu114qwoya6",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qwrozy",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "复习",
+      "start": "13:20:00",
+      "end": "13:30:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qwvx4h",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "进入考场准备",
+      "start": "13:40:00",
+      "end": "13:50:00",
+      "notes": "",
+      "color": "2",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qwcih7",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "管理学",
+      "start": "14:00:00",
+      "end": "16:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qwwo3k",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "复习",
+      "start": "16:10:00",
+      "end": "17:10:00",
+      "notes": "",
+      "color": "4",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qwcgix",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qwkmnu",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "复习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qwlkqu",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qwqg3k",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "both"
+      },
+      "id": "msu114qw6tdb",
+      "date": "2026-10-22"
+    },
+    {
+      "title": "起床",
+      "start": "06:20:00",
+      "end": "06:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu11ge0pl22",
+      "date": "2026-10-20"
+    },
+    {
+      "title": "洗漱10分，锻炼30分",
+      "start": "06:40:00",
+      "end": "07:20:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu11ge08iby",
+      "date": "2026-10-20"
+    },
+    {
+      "title": "吃早餐",
+      "start": "07:30:00",
+      "end": "08:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu11ge0z4vs",
+      "date": "2026-10-20"
+    },
+    {
+      "title": "学习",
+      "start": "08:10:00",
+      "end": "11:30:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu11ge0vt76",
+      "date": "2026-10-20"
+    },
+    {
+      "title": "复习",
+      "start": "11:40:00",
+      "end": "12:10:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu11ge0cviq",
+      "date": "2026-10-20"
+    },
+    {
+      "title": "午休",
+      "start": "12:20:00",
+      "end": "13:10:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu11ge0l8jf",
+      "date": "2026-10-20"
+    },
+    {
+      "title": "学习",
+      "start": "13:20:00",
+      "end": "16:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu11ge0no50",
+      "date": "2026-10-20"
+    },
+    {
+      "title": "复习",
+      "start": "16:10:00",
+      "end": "17:00:00",
+      "notes": "",
+      "color": "5",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu11ge0w7yr",
+      "date": "2026-10-20"
+    },
+    {
+      "title": "吃晚饭",
+      "start": "17:20:00",
+      "end": "18:00:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu11ge0gvz5",
+      "date": "2026-10-20"
+    },
+    {
+      "title": "学习",
+      "start": "18:10:00",
+      "end": "21:00:00",
+      "notes": "",
+      "color": "6",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu11ge00bto",
+      "date": "2026-10-20"
+    },
+    {
+      "title": "洗漱，洗澡",
+      "start": "21:10:00",
+      "end": "21:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu11ge0vpyq",
+      "date": "2026-10-20"
+    },
+    {
+      "title": "看书",
+      "start": "21:40:00",
+      "end": "22:30:00",
+      "notes": "",
+      "color": "1",
+      "customFields": {},
+      "reminder": {
+        "enabled": true,
+        "method": "vibrate"
+      },
+      "id": "msu11ge0lj2h",
+      "date": "2026-10-20"
+    }
+  ],
+  "config": {
+    "dayStart": 6,
+    "dayEnd": 23,
+    "customColumns": [],
+    "defaultTemplateId": "mstz9lvjlbhv"
+  },
+  "templates": [
+    {
+      "id": "mstz9lvjlbhv",
+      "name": "学习",
+      "events": [
+        {
+          "title": "起床",
+          "start": "06:20:00",
+          "end": "06:30:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "洗漱10分，锻炼30分",
+          "start": "06:40:00",
+          "end": "07:20:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "吃早餐",
+          "start": "07:30:00",
+          "end": "08:00:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "学习",
+          "start": "08:10:00",
+          "end": "11:30:00",
+          "notes": "",
+          "color": "6",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "复习",
+          "start": "11:40:00",
+          "end": "12:10:00",
+          "notes": "",
+          "color": "5",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "午休",
+          "start": "12:20:00",
+          "end": "13:10:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "学习",
+          "start": "13:20:00",
+          "end": "16:00:00",
+          "notes": "",
+          "color": "6",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "复习",
+          "start": "16:10:00",
+          "end": "17:00:00",
+          "notes": "",
+          "color": "5",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "吃晚饭",
+          "start": "17:20:00",
+          "end": "18:00:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "学习",
+          "start": "18:10:00",
+          "end": "21:00:00",
+          "notes": "",
+          "color": "6",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "洗漱，洗澡",
+          "start": "21:10:00",
+          "end": "21:30:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "看书",
+          "start": "21:40:00",
+          "end": "22:30:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "msu04qmin6st",
+      "name": "申论",
+      "events": [
+        {
+          "title": "起床",
+          "start": "06:20:00",
+          "end": "06:30:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "洗漱10分，锻炼30分",
+          "start": "06:40:00",
+          "end": "07:20:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "吃早餐",
+          "start": "07:30:00",
+          "end": "08:00:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "复习",
+          "start": "08:10:00",
+          "end": "08:30:00",
+          "notes": "",
+          "color": "5",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "进入考试准备",
+          "start": "08:40:00",
+          "end": "08:50:00",
+          "notes": "",
+          "color": "2",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "公共考试科目",
+          "start": "09:00:00",
+          "end": "11:00:00",
+          "notes": "",
+          "color": "6",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "复习",
+          "start": "11:40:00",
+          "end": "12:10:00",
+          "notes": "",
+          "color": "4",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "午休",
+          "start": "12:20:00",
+          "end": "13:10:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "复习",
+          "start": "13:20:00",
+          "end": "13:30:00",
+          "notes": "",
+          "color": "5",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "进入考场准备",
+          "start": "13:40:00",
+          "end": "13:50:00",
+          "notes": "",
+          "color": "2",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "申论",
+          "start": "14:00:00",
+          "end": "17:00:00",
+          "notes": "",
+          "color": "6",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "吃晚饭",
+          "start": "17:20:00",
+          "end": "18:00:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "复习",
+          "start": "18:10:00",
+          "end": "21:00:00",
+          "notes": "",
+          "color": "5",
+          "customFields": {},
+          "reminder": {
+            "enabled": false,
+            "method": "both"
+          }
+        },
+        {
+          "title": "洗漱，洗澡",
+          "start": "21:10:00",
+          "end": "21:30:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "看书",
+          "start": "21:40:00",
+          "end": "22:30:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        }
+      ]
+    },
+    {
+      "id": "msu06ed6avr3",
+      "name": "管理学考试",
+      "events": [
+        {
+          "title": "起床",
+          "start": "06:20:00",
+          "end": "06:30:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "洗漱10分，锻炼30分",
+          "start": "06:40:00",
+          "end": "07:20:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "吃早餐",
+          "start": "07:30:00",
+          "end": "08:00:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "复习",
+          "start": "08:10:00",
+          "end": "08:30:00",
+          "notes": "",
+          "color": "5",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "进入考试准备",
+          "start": "08:40:00",
+          "end": "08:50:00",
+          "notes": "",
+          "color": "2",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "公共考试科目",
+          "start": "09:00:00",
+          "end": "11:00:00",
+          "notes": "",
+          "color": "6",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "复习",
+          "start": "11:40:00",
+          "end": "12:10:00",
+          "notes": "",
+          "color": "4",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "vibrate"
+          }
+        },
+        {
+          "title": "午休",
+          "start": "12:20:00",
+          "end": "13:10:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "复习",
+          "start": "13:20:00",
+          "end": "13:30:00",
+          "notes": "",
+          "color": "5",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "进入考场准备",
+          "start": "13:40:00",
+          "end": "13:50:00",
+          "notes": "",
+          "color": "2",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "管理学",
+          "start": "14:00:00",
+          "end": "16:00:00",
+          "notes": "",
+          "color": "6",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "复习",
+          "start": "16:10:00",
+          "end": "17:10:00",
+          "notes": "",
+          "color": "4",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "吃晚饭",
+          "start": "17:20:00",
+          "end": "18:00:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "复习",
+          "start": "18:10:00",
+          "end": "21:00:00",
+          "notes": "",
+          "color": "5",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "洗漱，洗澡",
+          "start": "21:10:00",
+          "end": "21:30:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        },
+        {
+          "title": "看书",
+          "start": "21:40:00",
+          "end": "22:30:00",
+          "notes": "",
+          "color": "1",
+          "customFields": {},
+          "reminder": {
+            "enabled": true,
+            "method": "both"
+          }
+        }
+      ]
+    }
+  ],
+  "version": "1.0"
+}
