@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>⏱️ 暂停 · 标记 · 改名</title>
+    <title>⏱️ 间隔计时器 · 标记间距</title>
     <style>
         * {
             box-sizing: border-box;
@@ -52,10 +52,11 @@
             font-size: 2rem;
         }
 
+        /* 计时器主面板 - 只显示累计时长 */
         .clock-panel {
             background: #0c101e;
             border-radius: 2.5rem;
-            padding: 1.8rem 1rem;
+            padding: 2rem 1rem 1.8rem;
             margin-bottom: 1rem;
             box-shadow: inset 0 5px 8px rgba(0, 0, 0, 0.8), 0 2px 4px rgba(255, 255, 255, 0.02);
             border: 1px solid #2c3550;
@@ -64,7 +65,7 @@
 
         .live-time {
             font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
-            font-size: 4rem;
+            font-size: 4.2rem;
             font-weight: 600;
             text-align: center;
             color: #a8d0ff;
@@ -74,17 +75,17 @@
             word-break: break-word;
         }
 
-        .live-date {
+        .timer-label {
             text-align: center;
-            color: #7e8aa8;
-            font-size: 1rem;
-            letter-spacing: 2px;
-            margin-top: 0.4rem;
+            color: #6d7f9e;
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            margin-top: 0.3rem;
             font-weight: 400;
             text-transform: uppercase;
         }
 
-        .elapsed-badge {
+        .status-badge {
             position: absolute;
             bottom: -0.8rem;
             right: 1.5rem;
@@ -104,7 +105,7 @@
             letter-spacing: 0.5px;
         }
 
-        .elapsed-badge i {
+        .status-badge i {
             font-style: normal;
             font-size: 1rem;
         }
@@ -155,13 +156,6 @@
         .ctrl-btn.primary:hover {
             background: linear-gradient(135deg, #3a5ea0, #2a4a80);
             border-color: #7a9ee0;
-        }
-
-        .ctrl-btn:disabled {
-            opacity: 0.4;
-            cursor: not-allowed;
-            transform: none;
-            pointer-events: none;
         }
 
         .input-section {
@@ -246,29 +240,6 @@
         .mark-btn i {
             font-size: 1.2rem;
             filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
-        }
-
-        .reset-btn {
-            background: transparent;
-            border: 1px solid #2f3d5c;
-            border-radius: 3rem;
-            padding: 0.6rem 1.2rem;
-            color: #96a9d1;
-            font-size: 0.8rem;
-            font-weight: 500;
-            display: flex;
-            align-items: center;
-            gap: 0.4rem;
-            cursor: pointer;
-            transition: all 0.15s ease;
-            margin-left: auto;
-            margin-right: 0.3rem;
-        }
-
-        .reset-btn:hover {
-            background: #1a2338;
-            border-color: #4f6aa0;
-            color: #c0d2ff;
         }
 
         .marks-header {
@@ -368,7 +339,7 @@
         .mark-info {
             display: flex;
             flex-direction: column;
-            gap: 0.25rem;
+            gap: 0.3rem;
             flex: 1;
             min-width: 0;
         }
@@ -411,7 +382,8 @@
             background: #1f2a44;
         }
 
-        .mark-elapsed {
+        /* 标记时刻的计时器数值 */
+        .mark-moment {
             background: #1b2b4b;
             padding: 0.15rem 0.8rem;
             border-radius: 2rem;
@@ -422,25 +394,33 @@
             font-family: 'JetBrains Mono', monospace;
             letter-spacing: 0.3px;
             white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
         }
 
-        .mark-time {
+        /* 与上次标记间隔 */
+        .mark-gap {
+            background: #2a1f3a;
+            padding: 0.15rem 0.8rem;
+            border-radius: 2rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: #d4b8ff;
+            border: 1px solid #634394;
             font-family: 'JetBrains Mono', monospace;
-            font-size: 0.85rem;
-            color: #8096c0;
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        .mark-tags {
             display: flex;
             align-items: center;
             gap: 0.5rem;
             flex-wrap: wrap;
-        }
-
-        .mark-time span {
-            background: #1f2a44;
-            padding: 0.15rem 0.6rem;
-            border-radius: 2rem;
-            font-size: 0.75rem;
-            border: 1px solid #2e3d5f;
-            color: #b0c6f0;
         }
 
         .delete-btn {
@@ -554,7 +534,7 @@
                 letter-spacing: 3px;
             }
 
-            .elapsed-badge {
+            .status-badge {
                 bottom: -0.7rem;
                 right: 1rem;
                 padding: 0.3rem 1rem;
@@ -607,8 +587,8 @@
                 font-size: 1rem;
             }
 
-            .reset-btn {
-                margin-left: 0;
+            .mark-tags {
+                gap: 0.3rem;
             }
         }
     </style>
@@ -616,15 +596,15 @@
 <body>
     <div class="timer-container">
         <h1>
-            <span>⏱️</span> 从零开始 · 暂停 · 改名
+            <span>⏱️</span> 间隔计时器 · 标记间距
         </h1>
 
-        <!-- 主计时器 -->
+        <!-- 主计时器：只显示累计已过时长 -->
         <div class="clock-panel">
             <div class="live-time" id="liveTime">00:00:00</div>
-            <div class="live-date" id="liveDate">---</div>
-            <div class="elapsed-badge" id="elapsedBadge">
-                <i>⏳</i> 计时中 <span id="elapsedDisplay">00:00:00</span>
+            <div class="timer-label">已累计计时</div>
+            <div class="status-badge" id="statusBadge">
+                <i>⏳</i> 计时中
             </div>
         </div>
 
@@ -640,7 +620,7 @@
 
         <!-- 命名 & 标记输入区 -->
         <div class="input-section">
-            <div class="label-sm">🏷️ 为此刻命名 & 标记时长</div>
+            <div class="label-sm">🏷️ 为此刻命名 & 标记间隔</div>
             <div class="mark-input-group">
                 <input type="text" id="markNameInput" placeholder="例如：会议开始、灵感闪现、休息一下…" maxlength="40" autocomplete="off">
                 <button class="mark-btn" id="markBtn">
@@ -668,14 +648,12 @@
     <script>
         (function() {
             // ---------- 核心状态 ----------
-            // 计时器起始时间（毫秒时间戳）— 表示“计时开始”的真实时刻
+            // 计时器起始时间（毫秒时间戳）— 本次启动的真实时刻
             let timerStartTime = Date.now();
             // 已累积的毫秒数（暂停前累计）
             let accumulatedMs = 0;
             // 计时器是否正在运行
             let isRunning = true;
-            // 暂停时的时间戳（用于继续时计算）
-            let pauseTime = null;
             // 界面刷新定时器
             let clockInterval = null;
 
@@ -687,9 +665,7 @@
 
             // DOM 元素
             const liveTimeEl = document.getElementById('liveTime');
-            const liveDateEl = document.getElementById('liveDate');
-            const elapsedDisplay = document.getElementById('elapsedDisplay');
-            const elapsedBadge = document.getElementById('elapsedBadge');
+            const statusBadge = document.getElementById('statusBadge');
             const markNameInput = document.getElementById('markNameInput');
             const markBtn = document.getElementById('markBtn');
             const marksListEl = document.getElementById('marksList');
@@ -707,22 +683,6 @@
                 return `${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
             }
 
-            function formatMarkTime(timestamp) {
-                const d = new Date(timestamp);
-                const year = d.getFullYear();
-                const month = String(d.getMonth() + 1).padStart(2, '0');
-                const day = String(d.getDate()).padStart(2, '0');
-                const hours = String(d.getHours()).padStart(2, '0');
-                const minutes = String(d.getMinutes()).padStart(2, '0');
-                const seconds = String(d.getSeconds()).padStart(2, '0');
-                return `${year}.${month}.${day} ${hours}:${minutes}:${seconds}`;
-            }
-
-            function getTimeOnly(timestamp) {
-                const d = new Date(timestamp);
-                return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}:${String(d.getSeconds()).padStart(2, '0')}`;
-            }
-
             function escapeHtml(unsafe) {
                 if (!unsafe) return '';
                 return unsafe
@@ -733,13 +693,11 @@
                     .replace(/'/g, "&#039;");
             }
 
-            // ---------- 获取当前计时器已过毫秒数（核心）----------
+            // ---------- 获取当前计时器已过毫秒数 ----------
             function getCurrentElapsedMs() {
                 if (isRunning) {
-                    // 运行中：已累积 + (现在 - 本次启动时刻)
                     return accumulatedMs + (Date.now() - timerStartTime);
                 } else {
-                    // 暂停中：直接返回累积值（暂停时暂停时刻不增加）
                     return accumulatedMs;
                 }
             }
@@ -747,7 +705,7 @@
             // ---------- 保存 & 加载标记 ----------
             function saveMarks() {
                 try {
-                    localStorage.setItem('timer_marks_v3', JSON.stringify(marks));
+                    localStorage.setItem('timer_marks_v4', JSON.stringify(marks));
                 } catch (e) {
                     console.warn('保存标记失败', e);
                 }
@@ -755,7 +713,7 @@
 
             function loadMarks() {
                 try {
-                    const stored = localStorage.getItem('timer_marks_v3');
+                    const stored = localStorage.getItem('timer_marks_v4');
                     if (stored) {
                         marks = JSON.parse(stored);
                         if (!Array.isArray(marks)) marks = [];
@@ -769,84 +727,57 @@
                 renderMarks();
             }
 
-            // ---------- 更新界面（时钟 + 已过时间 + 暂停按钮状态）----------
-            function updateClockAndElapsed() {
-                const now = new Date();
-                // 显示当前时间
-                const hours = String(now.getHours()).padStart(2, '0');
-                const minutes = String(now.getMinutes()).padStart(2, '0');
-                const seconds = String(now.getSeconds()).padStart(2, '0');
-                liveTimeEl.textContent = `${hours}:${minutes}:${seconds}`;
-
-                const year = now.getFullYear();
-                const month = String(now.getMonth() + 1).padStart(2, '0');
-                const day = String(now.getDate()).padStart(2, '0');
-                const weekdays = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'];
-                const weekday = weekdays[now.getDay()];
-                liveDateEl.textContent = `${year}.${month}.${day} ${weekday}`;
-
-                // 更新已过时长显示
+            // ---------- 更新界面 ----------
+            function updateClock() {
                 const elapsedMs = getCurrentElapsedMs();
-                elapsedDisplay.textContent = formatElapsed(elapsedMs);
+                liveTimeEl.textContent = formatElapsed(elapsedMs);
 
-                // 更新暂停按钮状态文字
+                // 更新状态徽章
                 if (isRunning) {
+                    statusBadge.innerHTML = `<i>⏳</i> 计时中`;
                     pauseToggleBtn.innerHTML = '<span>⏸️</span> 暂停';
-                    elapsedBadge.innerHTML = `<i>⏳</i> 计时中 <span id="elapsedDisplay">${formatElapsed(elapsedMs)}</span>`;
                 } else {
+                    statusBadge.innerHTML = `<i>⏸️</i> 已暂停`;
                     pauseToggleBtn.innerHTML = '<span>▶️</span> 继续';
-                    elapsedBadge.innerHTML = `<i>⏸️</i> 已暂停 <span id="elapsedDisplay">${formatElapsed(elapsedMs)}</span>`;
                 }
-
-                // 重新获取 elapsedDisplay 引用（因为 innerHTML 重写了）
-                // 不需要额外操作，因为上面直接重新设置了内容
             }
 
             function startClock() {
                 if (clockInterval) clearInterval(clockInterval);
-                updateClockAndElapsed();
-                clockInterval = setInterval(updateClockAndElapsed, 200);
+                updateClock();
+                clockInterval = setInterval(updateClock, 200);
             }
 
             // ---------- 暂停 / 继续 ----------
             function togglePause() {
                 if (isRunning) {
-                    // 暂停：累积当前已过时间，设置标志
                     accumulatedMs = getCurrentElapsedMs();
                     isRunning = false;
-                    pauseTime = Date.now();
                 } else {
-                    // 继续：以当前时刻为新的起点，继续累计
                     timerStartTime = Date.now();
                     isRunning = true;
-                    pauseTime = null;
                 }
-                // 立即刷新界面
-                updateClockAndElapsed();
+                updateClock();
             }
 
-            // ---------- 重置计时器（清空标记并归零）----------
+            // ---------- 重置计时器 ----------
             function resetTimer() {
                 if (marks.length > 0) {
                     if (!confirm('重置计时器将同时清空所有时间标记，确定要继续吗？')) {
                         return;
                     }
                 }
-                // 重置状态
                 accumulatedMs = 0;
                 timerStartTime = Date.now();
                 isRunning = true;
-                pauseTime = null;
                 marks = [];
                 editingMarkId = null;
                 saveMarks();
                 renderMarks();
-                updateClockAndElapsed();
-                // 更新暂停按钮文字
-                pauseToggleBtn.innerHTML = '<span>⏸️</span> 暂停';
+                updateClock();
             }
 
-            // ---------- 渲染标记列表 ----------
+            // ---------- 渲染标记列表（核心：计算与上次标记的间隔）----------
             function renderMarks() {
                 marksCountEl.textContent = marks.length;
 
@@ -855,38 +786,55 @@
                     return;
                 }
 
-                // 按时间倒序
-                const sortedMarks = [...marks].sort((a, b) => b.timestamp - a.timestamp);
+                // 按时间正序排列（最早的在前），便于计算间隔
+                const sortedMarks = [...marks].sort((a, b) => a.timestamp - b.timestamp);
+
+                // 为每个标记计算与上一个标记的间隔
+                const marksWithGap = sortedMarks.map((mark, index) => {
+                    // 标记时刻的计时器数值（毫秒）
+                    const markElapsed = mark.elapsedMsAtMark !== undefined ? mark.elapsedMsAtMark : 0;
+                    
+                    let gapMs = 0;
+                    let isFirst = false;
+
+                    if (index === 0) {
+                        // 第一个标记：间隔 = 从计时开始到标记时刻的时长
+                        gapMs = markElapsed;
+                        isFirst = true;
+                    } else {
+                        // 非第一个标记：间隔 = 当前标记时刻 - 上一个标记时刻
+                        const prevMark = sortedMarks[index - 1];
+                        const prevElapsed = prevMark.elapsedMsAtMark !== undefined ? prevMark.elapsedMsAtMark : 0;
+                        gapMs = markElapsed - prevElapsed;
+                        // 防止负数（理论上不会，但容错）
+                        if (gapMs < 0) gapMs = 0;
+                    }
+
+                    return {
+                        ...mark,
+                        gapMs,
+                        isFirst,
+                        markElapsed
+                    };
+                });
+
+                // 按时间倒序显示（最新的在前面）
+                const displayMarks = [...marksWithGap].reverse();
 
                 let html = '';
-                sortedMarks.forEach((mark) => {
-                    const formattedTime = formatMarkTime(mark.timestamp);
-                    const timeOnly = getTimeOnly(mark.timestamp);
-                    // 标记时刻相对于计时起点的时长
-                    // 注意：标记记录的是真实时间戳，所以时长 = mark.timestamp - 计时开始时刻(真实)
-                    // 但因为我们有暂停机制，标记时长应该基于“计时器显示的时间”还是“真实世界时间”？
-                    // 根据需求“显示每一个标记时间的时长”，通常理解为：从计时开始到标记那一刻，计时器上显示的时间长度。
-                    // 但标记是在真实时间发生的，如果计时器暂停期间标记，时长不增加？还是增加？
-                    // 合理做法：标记的时长应该是从计时开始（第一次启动）到标记时刻，计时器所累积的时间。
-                    // 但暂停期间，计时器累积时间不变，所以标记时长应该等于暂停前的累积值。
-                    // 因此我们不应该用 mark.timestamp - timerStartTime，而是需要记录每个标记时刻的累积时长。
-                    // 需要修改数据结构：在添加标记时存储当时的累积时长。
-                    // 为了保证兼容性，如果旧数据没有 elapsedAtMark 字段，则用当前逻辑回退。
-                    
-                    // 修改：现在我们在添加标记时会存入 elapsedMsAtMark。
-                    // 这里显示时优先用那个字段。
-                    let elapsedMs;
-                    if (mark.elapsedMsAtMark !== undefined) {
-                        elapsedMs = mark.elapsedMsAtMark;
-                    } else {
-                        // 兼容旧数据：粗略计算（可能不准确），假设没有暂停
-                        elapsedMs = mark.timestamp - timerStartTime;
-                    }
-                    const elapsedFormatted = formatElapsed(elapsedMs);
+                displayMarks.forEach((mark) => {
                     const safeName = escapeHtml(mark.name);
-                    
-                    // 判断是否正在编辑此标记
                     const isEditing = (editingMarkId === mark.id);
+                    const gapFormatted = formatElapsed(mark.gapMs);
+                    const momentFormatted = formatElapsed(mark.markElapsed);
+
+                    // 间隔标签的显示文本
+                    let gapLabel = '';
+                    if (mark.isFirst) {
+                        gapLabel = `⏱ 距开始 ${gapFormatted}`;
+                    } else {
+                        gapLabel = `⏱ 距上次 ${gapFormatted}`;
+                    }
 
                     html += `
                         <div class="mark-card" data-id="${mark.id}">
@@ -896,11 +844,10 @@
                                         `<input type="text" class="edit-name-input" id="edit-input-${mark.id}" value="${safeName}" maxlength="40" autocomplete="off">` : 
                                         `<div class="mark-name">${safeName} <button class="edit-name-btn" data-id="${mark.id}" title="编辑名称">✏️</button></div>`
                                     }
-                                    <div class="mark-elapsed" title="从计时开始到标记时刻的时长">⏱ +${elapsedFormatted}</div>
                                 </div>
-                                <div class="mark-time">
-                                    <span>🕒 ${timeOnly}</span>
-                                    ${formattedTime}
+                                <div class="mark-tags">
+                                    <span class="mark-moment" title="标记时刻的累计计时">📌 ${momentFormatted}</span>
+                                    <span class="mark-gap" title="${mark.isFirst ? '从计时开始到首次标记的时长' : '与上一次标记的间隔时长'}">${gapLabel}</span>
                                 </div>
                             </div>
                             <div style="display: flex; align-items: center; gap: 0.2rem;">
@@ -919,8 +866,7 @@
 
                 marksListEl.innerHTML = html;
 
-                // 绑定事件（因为 innerHTML 重写，需要重新绑定所有按钮）
-                // 编辑名称按钮
+                // 绑定事件
                 document.querySelectorAll('.edit-name-btn').forEach(btn => {
                     btn.addEventListener('click', (e) => {
                         e.stopPropagation();
@@ -929,7 +875,6 @@
                     });
                 });
 
-                // 保存编辑
                 document.querySelectorAll('.edit-save').forEach(btn => {
                     btn.addEventListener('click', (e) => {
                         e.stopPropagation();
@@ -938,7 +883,6 @@
                     });
                 });
 
-                // 取消编辑
                 document.querySelectorAll('.edit-cancel').forEach(btn => {
                     btn.addEventListener('click', (e) => {
                         e.stopPropagation();
@@ -946,7 +890,6 @@
                     });
                 });
 
-                // 删除按钮
                 document.querySelectorAll('.delete-btn').forEach(btn => {
                     btn.addEventListener('click', (e) => {
                         e.stopPropagation();
@@ -955,13 +898,12 @@
                     });
                 });
 
-                // 如果正在编辑，自动聚焦输入框
+                // 聚焦编辑框
                 if (editingMarkId !== null) {
                     const input = document.getElementById(`edit-input-${editingMarkId}`);
                     if (input) {
                         input.focus();
                         input.select();
-                        // 绑定回车保存和ESC取消
                         input.addEventListener('keydown', (e) => {
                             if (e.key === 'Enter') {
                                 e.preventDefault();
@@ -975,9 +917,8 @@
                 }
             }
 
-            // ---------- 编辑名称相关 ----------
+            // ---------- 编辑名称 ----------
             function startEditing(id) {
-                // 如果已有编辑，先取消
                 if (editingMarkId !== null) {
                     cancelEditing();
                 }
@@ -1022,14 +963,13 @@
 
                 const id = Date.now() + Math.floor(Math.random() * 10000);
                 const timestamp = Date.now();
-                // 记录当前计时器累积的时长（毫秒）作为标记时长
                 const elapsedMsAtMark = getCurrentElapsedMs();
 
                 marks.push({
                     id,
                     name,
                     timestamp,
-                    elapsedMsAtMark   // 关键：存储标记时刻的累积时长
+                    elapsedMsAtMark
                 });
 
                 saveMarks();
@@ -1038,14 +978,13 @@
                 markNameInput.value = '';
                 markNameInput.focus();
 
-                // 如果正在编辑其他标记，取消编辑状态
                 if (editingMarkId !== null) {
                     editingMarkId = null;
                 }
-                renderMarks(); // 刷新
+                renderMarks();
             }
 
-            // ---------- 清空全部标记 ----------
+            // ---------- 清空全部 ----------
             function clearAllMarks() {
                 if (marks.length === 0) return;
                 if (confirm('确定要删除所有时间标记吗？此操作不可撤销。')) {
@@ -1058,19 +997,12 @@
 
             // ---------- 初始化 ----------
             function init() {
-                // 重置按钮
                 resetTimerBtn.onclick = resetTimer;
-
-                // 暂停/继续按钮
                 pauseToggleBtn.onclick = togglePause;
 
-                // 加载标记
                 loadMarks();
-
-                // 启动时钟
                 startClock();
 
-                // 绑定添加标记事件
                 markBtn.addEventListener('click', addMark);
                 markNameInput.addEventListener('keypress', (e) => {
                     if (e.key === 'Enter') {
@@ -1080,11 +1012,9 @@
                 });
                 clearAllBtn.addEventListener('click', clearAllMarks);
 
-                // 聚焦输入框
                 markNameInput.focus();
             }
 
-            // 启动
             init();
         })();
     </script>
